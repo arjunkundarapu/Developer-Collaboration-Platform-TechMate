@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+supabase
+pydantic
+python-jose[cryptography]
+PyJWT
+pytest
+pytest-asyncio
